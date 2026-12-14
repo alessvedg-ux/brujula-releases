@@ -1,0 +1,54 @@
+@font-face{font-family:Baloo;src:url(baloo.ttf) format("truetype");font-weight:400 800;font-display:swap}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+:root{color-scheme:dark;--mint:#70f0da;--line:#2a404b}
+body{margin:0;background:radial-gradient(ellipse 80% 560px at 50% 0,#16353d,transparent),#0b141c;color:#f5fbff;font:16px/1.55 "Segoe UI",system-ui,sans-serif}
+.wrap{width:min(1180px,92%);margin:auto}
+header{background:#0e1a23ee;border-bottom:1px solid var(--line)}
+header .wrap,nav,.brand,.btn,footer,.heading,label,#filtros{display:flex;align-items:center;gap:12px}
+header .wrap{min-height:76px}
+a{color:inherit;text-decoration:none}
+nav{margin-left:auto;gap:30px;margin-right:20px;color:#d3e5e9;font-size:15px;font-weight:600}
+nav a:hover,footer a:hover{color:var(--mint)}
+.brand,h1,h2,h3,h4{font-family:Baloo,"Segoe UI",sans-serif;line-height:1.1;margin:0;font-weight:750}
+.brand{font-size:30px;gap:9px}
+.btn{display:inline-flex;padding:14px 24px;gap:10px;color:#072a31;background:linear-gradient(125deg,#89f9d2,#49dedb);border-radius:12px;font-weight:700;box-shadow:0 5px 24px #0de9ce24}
+.btn:hover{filter:brightness(1.1)}
+.small{padding:9px 16px;font-size:15px}
+.hero,#comunidad{position:relative;display:flex;align-items:center;justify-content:space-between;isolation:isolate;border-radius:22px;border:1px solid #44727d;overflow:hidden;padding:38px 5%;margin:28px 0 42px;background:linear-gradient(90deg,#102a3df5,#102d43da 44%,#2965752c 85%),url(img/frutiger-aero.jpg) right center/cover}
+.hero>div{max-width:56%}
+.greeting{display:inline-block;padding:4px 14px;color:#cbfaf2;border:1px solid #61a7af;background:#103842bc;border-radius:13px 13px 13px 2px;font-size:15px;font-weight:600}
+h1{font-size:clamp(62px,7.5vw,96px);letter-spacing:-.035em;margin:9px 0 0}
+.hero p,#comunidad p{font-size:clamp(17px,1.6vw,20px);color:#e3f6fb;max-width:510px;margin:0 0 24px;line-height:1.45}
+small{font-size:13px;color:#c4e2ec;display:block;margin-top:12px}
+.nori{position:absolute;right:6%;height:96%;width:38%;object-fit:contain;filter:drop-shadow(0 14px 14px #03273b50);z-index:-1}
+.heading,footer{justify-content:space-between}
+h2{font-size:clamp(28px,3vw,38px);letter-spacing:-.015em}
+#herramientas,#comunidad{scroll-margin:22px}
+label,button{background:#15242e;border:1px solid var(--line);border-radius:10px;color:#c6dbe1;padding:9px 15px;font:600 14px/1.4 "Segoe UI",system-ui,sans-serif}
+label:focus-within{border-color:var(--mint)}
+input{outline:none;border:none;background:none;color:white;font:inherit;width:210px;min-width:0}
+input::placeholder{color:#a8bdc7}
+#filtros{margin:20px 0 30px;flex-wrap:wrap;gap:8px}
+button{cursor:pointer}
+button:hover{border-color:#63abaf}
+button[aria-pressed=true]{background:#174743;color:var(--mint);border-color:#4dc9b1}
+h3{color:#cbe9ed;font-size:23px;margin:0 0 15px;display:flex;align-items:center;gap:14px}
+h3:after{content:"";height:1px;background:var(--line);flex:1}
+.group{margin-bottom:36px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+article{overflow:hidden;background:#13212c;border-radius:16px;border:1px solid #273b48;padding-bottom:20px}
+.picture{position:relative;height:116px;overflow:hidden;background:linear-gradient(130deg,#48346c,#bb7295)}
+.picture.logros{background:linear-gradient(130deg,#13496a,#188c86)}
+.picture img{width:100%;height:100%;object-fit:cover;object-position:right center}
+.picture .sticker{position:absolute;left:4%;bottom:0;width:30%;height:94%;object-fit:contain;object-position:center bottom;filter:drop-shadow(0 2px 4px #08111b77)}
+h4{margin:19px 20px 7px;font-size:23px}
+article p{color:#b9cdd7;margin:0 20px;font-size:15px}
+#comunidad{background:linear-gradient(90deg,#122443fa,#1c2343ce 53%,transparent),url(img/banner-mccommunity.jpg) center/cover;border-color:#455581;margin:46px 0 32px}
+#comunidad p{font-size:17px;margin:10px 0 0}
+#comunidad img{width:27%;max-height:190px;object-fit:contain}
+footer{padding:24px 0 38px;border-top:1px solid var(--line);color:#adc3cf;font-size:14px}
+@media(max-width:930px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nori{right:3%;width:40%}.hero>div{max-width:60%}}
+@media(max-width:720px){nav{display:none}.small{margin-left:auto}.heading{align-items:stretch;flex-direction:column}input{flex:1}.brand{font-size:24px}.brand img{width:38px;height:38px}.hero,#comunidad{padding:24px 20px}.hero{margin:16px 0 30px;background-position:68% center}.hero>div{max-width:none;width:100%}.nori{height:160px;width:37%;right:2%;top:10px}.hero p{margin:32px 0 18px;font-size:16px}.hero h1{font-size:clamp(39px,12vw,64px);margin:14px 0 0}.hero .btn{justify-content:center;width:100%}.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#0c2639fa,#0c2639ce 46%,transparent 72%);z-index:-2}.greeting{font-size:13px}#comunidad{display:block;background-position:right}#comunidad img{width:120px;margin:auto;display:block}#comunidad p{font-size:16px;margin:10px 0 16px}#comunidad>div{text-shadow:0 1px 5px #051127}#filtros{gap:6px;margin-top:14px}button{padding:8px 11px;font-size:13px}}
+@media(max-width:570px){.grid{grid-template-columns:1fr;gap:14px}.picture{height:108px}.small{padding:9px 12px}.hero p{margin-top:44px}.nori{height:142px}#comunidad{background-image:linear-gradient(#122443f5,#122443d6 60%,#15163322),url(img/banner-mccommunity.jpg)}}
+
